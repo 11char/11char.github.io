@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 480" role="img" aria-labelledby="title desc">
+  <title id="title">Dachan profile mark</title>
+  <desc id="desc">A geometric profile mark with the letter D.</desc>
+  <rect width="480" height="480" rx="36" fill="#10202e"/>
+  <rect x="56" y="56" width="368" height="368" rx="28" fill="#f7f8fb"/>
+  <path d="M112 112h132c78 0 132 52 132 128s-54 128-132 128H112V112Z" fill="#0f766e"/>
+  <path d="M178 170h62c42 0 70 28 70 70s-28 70-70 70h-62V170Z" fill="#f7f8fb"/>
+  <path d="M112 112h70v256h-70V112Z" fill="#c2410c"/>
+  <path d="M112 112h132c78 0 132 52 132 128s-54 128-132 128H112" fill="none" stroke="#10202e" stroke-width="12"/>
+</svg>
